@@ -1,0 +1,10 @@
+numpy
+pandas
+openpyxl
+sqlalchemy
+pymysql
+mysql
+mysql-connector-python
+streamlit
+matplotlib
+plotly
